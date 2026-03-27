@@ -1,0 +1,20 @@
+ .card h3 {
+   font-size: 1rem;
+   font-weight: 600;
+   color: var(--text);
+   text-transform: capitalize;
+ }
+ 
+ .card p {
+   font-size: 0.875rem;
+   color: var(--text-muted);
+   line-height: 1.5;
+ }
+ 
+
+.author {
+   font-size: 0.8rem;
+   color: var(--text-muted);
+   font-weight: 500;
+   margin-top: auto;
+ }

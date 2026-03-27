@@ -1,0 +1,28 @@
+.form {
+   max-width: 400px;
+   margin: 100px auto;
+   background: var(--surface);
+   padding: calc(var(--spacing) * 2);
+   border-radius: var(--radius);
+   box-shadow: var(--shadow);
+   display: flex;
+   flex-direction: column;
+   gap: var(--spacing);
+ }
+ 
+ .form h2 {
+   text-align: center;
+   color: var(--text);
+ }
+ 
+ .formGroup {
+   display: flex;
+   flex-direction: column;
+   gap: 6px;
+ }
+ 
+ .formGroup label {
+   font-weight: 500;
+   font-size: 0.9rem;
+ } 
+ 

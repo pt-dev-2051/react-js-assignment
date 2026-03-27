@@ -1,0 +1,88 @@
+/* ── Buttons ── */
+ .btnPrimary {
+   padding: 10px 20px;
+   background: var(--primary);
+   color: white;
+   border: none;
+   border-radius: var(--radius);
+   font-size: 0.9rem;
+   font-weight: 600;
+   transition: opacity 0.2s;
+ }
+ .btnPrimary:hover { opacity: 0.85; }
+ .btnPrimary:disabled { opacity: 0.5; cursor: not-allowed; }
+ 
+ .btnOutline {
+   padding: 6px 16px;
+   background: transparent;
+   color: var(--primary);
+   border: 1px solid var(--primary);
+   border-radius: 20px;
+   font-size: 0.85rem;
+   font-weight: 500;
+   transition: all 0.2s;
+ }
+ .btnOutline:hover { background: var(--primary); color: white; }
+ 
+ .btnDanger {
+   padding: 6px 16px;
+   background: transparent;
+   color: var(--danger);
+   border: 1px solid var(--danger);
+   border-radius: 20px;
+   font-size: 0.85rem;
+   font-weight: 600;
+   transition: all 0.2s;
+ }
+ .btnDanger:hover { background: var(--danger); color: white; }
+ 
+ .btnWhite {
+   padding: 8px 20px;
+   background: white;
+   color: var(--primary);
+   border: none;
+   border-radius: var(--radius);
+   font-weight: 600;
+   font-size: 0.9rem;
+   transition: opacity 0.2s;
+ }
+ .btnWhite:hover { opacity: 0.85; }
+ 
+ /* ── Card ── */
+ .card {
+   background: var(--surface);
+   border-radius: var(--radius);
+   box-shadow: var(--shadow);
+   padding: var(--spacing);
+   transition: transform 0.2s;
+ }
+ .card:hover { transform: translateY(-2px); }
+ 
+ /* ── Input ── */
+ .input {
+   width: 100%;
+   padding: 10px 12px;
+   border: 1px solid var(--border);
+   border-radius: var(--radius);
+   font-size: 1rem;
+   outline: none;
+   background: var(--surface);
+   transition: border-color 0.2s;
+ }
+ .input:focus { border-color: var(--primary); }
+ 
+ /* ── Error text ── */
+ .errorText {
+   color: var(--danger);
+   font-size: 0.85rem;
+ }
+ 
+ /* ── Section heading ── */
+ .sectionTitle {
+   font-size: 1.5rem;
+   font-weight: 700;
+   color: var(--text);
+   margin-bottom: 16px;
+   padding-bottom: 8px;
+   border-bottom: 2px solid var(--primary);
+ }

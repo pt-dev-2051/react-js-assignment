@@ -1,0 +1,13 @@
+ :root {
+   --primary: #4f46e5;
+   --primary-hover: #4338ca;
+   --danger: #ef4444;
+   --bg: #f5f7fa;
+   --surface: #ffffff;
+   --text: #1f2937;
+   --text-muted: #6b7280;
+   --border: #e5e7eb;
+   --radius: 8px;
+   --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+   --spacing: 16px;
+ }

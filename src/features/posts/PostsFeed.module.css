@@ -1,0 +1,24 @@
+.container { padding: var(--spacing); }
+ 
+ .grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+   gap: var(--spacing);
+   margin: var(--spacing) 0;
+ }
+ 
+ .pagination {
+   display: flex;
+   align-items: center;
+   gap: var(--spacing);
+   justify-content: center;
+   margin-top: var(--spacing);
+ }
+ 
+ .pagination span {
+   font-weight: 600;
+   color: var(--text);
+   min-width: 60px;
+   text-align: center;
+ }
+ 
